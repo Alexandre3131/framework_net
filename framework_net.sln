@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiNetCore", "ApiNetCore\ApiNetCore.csproj", "{842C121C-6888-6609-566B-C1BB1EC65798}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{842C121C-6888-6609-566B-C1BB1EC65798}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{842C121C-6888-6609-566B-C1BB1EC65798}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{842C121C-6888-6609-566B-C1BB1EC65798}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{842C121C-6888-6609-566B-C1BB1EC65798}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {49745FE4-2FBD-48B7-B690-662ACB49979E}
+	EndGlobalSection
+EndGlobal
