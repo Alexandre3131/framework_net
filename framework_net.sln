@@ -1,8 +1,10 @@
-Microsoft Visual Studio Solution File, Format Version 12.00
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiNetCore", "ApiNetCore\ApiNetCore.csproj", "{842C121C-6888-6609-566B-C1BB1EC65798}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVCWebApp", "MVCWebApp\MVCWebApp.csproj", "{843D47BF-74DA-45CB-BBB9-9D87B5F86F11}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -14,6 +16,10 @@ Global
 		{842C121C-6888-6609-566B-C1BB1EC65798}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{842C121C-6888-6609-566B-C1BB1EC65798}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{842C121C-6888-6609-566B-C1BB1EC65798}.Release|Any CPU.Build.0 = Release|Any CPU
+		{843D47BF-74DA-45CB-BBB9-9D87B5F86F11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{843D47BF-74DA-45CB-BBB9-9D87B5F86F11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{843D47BF-74DA-45CB-BBB9-9D87B5F86F11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{843D47BF-74DA-45CB-BBB9-9D87B5F86F11}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
